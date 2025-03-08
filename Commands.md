@@ -2,6 +2,7 @@ Wondering what placeholders can you use in each reward?\
 \
 Available placeholders depend on each reward.\
 \
+**By default all rewards are run as command console. Be careful!**\
 ⚠️ For information about [Command Modifiers click here](https://github.com/AlonsoAliaga/PixelmonSpigot/wiki/Commands-modifiers).
 ## Placeholders per reward type
 
