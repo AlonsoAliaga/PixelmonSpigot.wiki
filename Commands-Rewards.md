@@ -405,7 +405,6 @@ Available placeholders depend on each reward.\
 `{POKEMON_RARITY}` - Pokemon rarity.\
 `{POKEMON_RARITY_UPPERCASE}` - Pokemon rarity in uppercase.
 
-## On-pokedex-post-rewards ✅
 ## On-pokedex-post-unknown-to-seen-rewards ✅
 ## On-pokedex-post-unknown-to-caught-rewards ✅
 ## On-pokedex-post-seen-to-unknown-rewards ✅
