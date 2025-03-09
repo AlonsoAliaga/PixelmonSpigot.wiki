@@ -27,7 +27,7 @@ Available placeholders depend on each reward.\
 `{PLAYER_BLOCK_Y_2}` - Player block y location (int).\
 `{PLAYER_BLOCK_Z_2}` - Player block z location (int).
 
-## On-battle-win-against-player-for-loser-rewards
+## On-battle-win-against-player-for-loser-rewards ✅
 **For winner player:**\
 `{PLAYER_NAME_1}` - Player name\
 `{PLAYER_UUID_1}` - Player unique id.\
