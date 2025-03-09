@@ -345,36 +345,6 @@ Available placeholders depend on each reward.\
 `{POKEMON_RARITY}` - Pokemon rarity.\
 `{POKEMON_RARITY_UPPERCASE}` - Pokemon rarity in uppercase.
 
-## On-pokedex-post-rewards ✅
-**For event:**\
-`{CAUSE}` - Update cause.\
-`{OLD_STATUS}` - Old status of pokemon in pokedex.\
-`{NEW_STATUS}` - New status of pokemon in pokedex.\
-\
-**For player:**\
-`{PLAYER_NAME}` - Player name\
-`{PLAYER_UUID}` - Player unique id.\
-`{PLAYER_X}` - Player x axis (double).\
-`{PLAYER_Y}` - Player y axis (double).\
-`{PLAYER_Z}` - Player z axis (double).\
-`{PLAYER_BLOCK_X}` - Player block x location (int).\
-`{PLAYER_BLOCK_Y}` - Player block y location (int).\
-\
-**For pokemon:**\
-`{POKEMON_NAME}` - Pokemon name.\
-`{POKEMON_LEVEL}` - Pokemon level.\
-`{POKEMON_GENDER}` - Pokemon gender.\
-`{POKEMON_SPECIES_ID}` - Pokemon ID.\
-`{POKEMON_GENERATION}` - Pokemon generation.\
-`{POKEMON_RARITY}` - Pokemon rarity.\
-`{POKEMON_RARITY_UPPERCASE}` - Pokemon rarity in uppercase.\
-\
-**For pokedex:**\
-`{POKEDEX_CAUGHT_COUNT}` - Pokedex caught count.\
-`{POKEDEX_SEEN_COUNT}` - Pokedex seen count.\
-`{POKEDEX_CAUGHT_COMPLETION_PERCENTAGE}` - Pokedex caught completion percentage (float).\
-`{POKEDEX_SEEN_COMPLETION_PERCENTAGE}` - Pokedex seen completion percentage (float).\
-
 ## On-ride-pokemon-rewards ✅
 **For player:**\
 `{PLAYER_NAME}` - Player name\
@@ -434,3 +404,39 @@ Available placeholders depend on each reward.\
 `{POKEMON_GENERATION}` - Pokemon generation.\
 `{POKEMON_RARITY}` - Pokemon rarity.\
 `{POKEMON_RARITY_UPPERCASE}` - Pokemon rarity in uppercase.
+
+## On-pokedex-post-rewards ✅
+## On-pokedex-post-unknown-to-seen-rewards ✅
+## On-pokedex-post-unknown-to-caught-rewards ✅
+## On-pokedex-post-seen-to-unknown-rewards ✅
+## On-pokedex-post-seen-to-caught-rewards ✅
+## On-pokedex-post-caught-to-unknown-rewards ✅
+## On-pokedex-post-caught-to-seen-rewards ✅
+**For event:**\
+`{CAUSE}` - Update cause.\
+`{OLD_STATUS}` - Old status of pokemon in pokedex.\
+`{NEW_STATUS}` - New status of pokemon in pokedex.\
+\
+**For player:**\
+`{PLAYER_NAME}` - Player name\
+`{PLAYER_UUID}` - Player unique id.\
+`{PLAYER_X}` - Player x axis (double).\
+`{PLAYER_Y}` - Player y axis (double).\
+`{PLAYER_Z}` - Player z axis (double).\
+`{PLAYER_BLOCK_X}` - Player block x location (int).\
+`{PLAYER_BLOCK_Y}` - Player block y location (int).\
+\
+**For pokemon:**\
+`{POKEMON_NAME}` - Pokemon name.\
+`{POKEMON_LEVEL}` - Pokemon level.\
+`{POKEMON_GENDER}` - Pokemon gender.\
+`{POKEMON_SPECIES_ID}` - Pokemon ID.\
+`{POKEMON_GENERATION}` - Pokemon generation.\
+`{POKEMON_RARITY}` - Pokemon rarity.\
+`{POKEMON_RARITY_UPPERCASE}` - Pokemon rarity in uppercase.\
+\
+**For pokedex:**\
+`{POKEDEX_CAUGHT_COUNT}` - Pokedex caught count.\
+`{POKEDEX_SEEN_COUNT}` - Pokedex seen count.\
+`{POKEDEX_CAUGHT_COMPLETION_PERCENTAGE}` - Pokedex caught completion percentage (float).\
+`{POKEDEX_SEEN_COMPLETION_PERCENTAGE}` - Pokedex seen completion percentage (float).\
